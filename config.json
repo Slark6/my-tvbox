@@ -1,0 +1,20 @@
+{
+  "urls": [
+    {
+      "name": "QIST主源",
+      "url": "https://qist.ugigc.dpdns.org/jsm.json"
+    },
+    {
+      "name": "QIST镜像",
+      "url": "https://github.moeyy.xyz/raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "name": "QIST备用",
+      "url": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://fty.xxooo.cf/tv"
+    }
+  ]
+}
